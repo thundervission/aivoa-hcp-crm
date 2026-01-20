@@ -1,0 +1,22 @@
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: 24px;
+  height: 100vh;
+}
+
+.left-panel {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  overflow-y: auto;
+}
+
+.right-panel {
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
