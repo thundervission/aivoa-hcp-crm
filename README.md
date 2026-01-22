@@ -1,5 +1,7 @@
 # AI-First CRM – HCP Log Interaction Module (AIVOA Assignment)
 
+> **Submission Note:** Please find my assignment attached.
+
 ## Overview
 This project implements an **AI-First Customer Relationship Management (CRM)** module focused on logging interactions with **Healthcare Professionals (HCPs)**.
 
